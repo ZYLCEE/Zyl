@@ -2,3 +2,6 @@ Elementary School: Magallanes North Elementary School
 Year Graduated: 2017
 High School: Father Urios Academy of Magallanes Inc.
 Year Graduated: 2023
+College: Caraga State University Cabadbaran Campus
+Program: BSIT
+Year Level: Third Year
