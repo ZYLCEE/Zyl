@@ -4,3 +4,10 @@ LastName: Dalagon
 Gender: Female
 Age: 19
 Birthday: October 16, 2005
+Birth of Place: Butuan City Hospital
+Religion: Roman Catholic
+Father's Name: Cesar P. Dalagon
+Father's Occupation: Program Coordinator
+Mother's Name: Ma. Gilda J. Dalagon
+Mother's Occupation: HouseWife
+
